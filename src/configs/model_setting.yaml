@@ -1,0 +1,41 @@
+DLinear:
+  moving_avg: 25
+  individual: false
+  dropout: 0.1
+
+VanillaLSTM:
+  d_model: 128
+  num_layers: 2
+  dropout: 0.1
+
+VanillaTransformer:
+  d_model: 256
+  nhead: 4
+  num_layers: 2
+  dim_feedforward: 1024
+  dropout: 0.1
+
+#DLinear:
+#  moving_avg: 25
+#  enc_in: 125 
+#  dropout: 0.1
+#  individual: false
+
+
+#MODEL_CONFIG:
+#  DLinear:
+#    moving_avg: 25
+#    individual: false
+#    dropout: 0.1
+
+#  VanillaLSTM:
+#    d_model: 128
+#    num_layers: 2
+#    dropout: 0.1
+
+#  VanillaTransformer:
+#    d_model: 256
+#    nhead: 4
+#    num_layers: 2
+#    dim_feedforward: 1024
+#    dropout: 0.1
